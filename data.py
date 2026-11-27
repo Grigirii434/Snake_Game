@@ -1,0 +1,11 @@
+WIDTH = 600
+HEIGHT = 600
+FPS = 10
+x = (WIDTH / 2 - 40)
+y = (HEIGHT / 2 - 40)
+snake_x = 30
+snake_y = 30
+apple_on_board1 = False
+x_apple = 0
+y_apple = 0
+Score = 0
